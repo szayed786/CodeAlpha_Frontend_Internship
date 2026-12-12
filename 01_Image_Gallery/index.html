@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frame — Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">FRAME<span>.</span></a>
+    <p>Curated moments · Visual gallery</p>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <p class="eyebrow">A LITTLE INSPIRATION</p>
+      <h1>Explore the <em>visual world.</em></h1>
+      <p class="sub">A responsive image gallery with category filters and a full-screen lightbox.</p>
+    </section>
+
+    <nav class="filters" aria-label="Gallery filters">
+      <button class="filter active" data-filter="all">All photos</button>
+      <button class="filter" data-filter="nature">Nature</button>
+      <button class="filter" data-filter="architecture">Architecture</button>
+      <button class="filter" data-filter="travel">Travel</button>
+    </nav>
+
+    <section class="gallery" id="gallery" aria-label="Photo gallery">
+      <article class="photo-card" data-category="nature">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900&q=85" alt="Mountain lake surrounded by green mountains">
+        <div class="photo-info"><span>Nature</span><h2>Quiet Horizons</h2></div>
+      </article>
+      <article class="photo-card" data-category="architecture">
+        <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=900&q=85" alt="Modern geometric architecture">
+        <div class="photo-info"><span>Architecture</span><h2>Lines & Light</h2></div>
+      </article>
+      <article class="photo-card" data-category="travel">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900&q=85" alt="Scenic road through a mountain landscape">
+        <div class="photo-info"><span>Travel</span><h2>The Long Way</h2></div>
+      </article>
+      <article class="photo-card" data-category="nature">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=900&q=85" alt="Sunlight passing through a forest">
+        <div class="photo-info"><span>Nature</span><h2>Into the Woods</h2></div>
+      </article>
+      <article class="photo-card" data-category="travel">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=900&q=85" alt="Snowy mountain under a starry sky">
+        <div class="photo-info"><span>Travel</span><h2>Above the Clouds</h2></div>
+      </article>
+      <article class="photo-card" data-category="architecture">
+        <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=900&q=85" alt="Minimal white modern building">
+        <div class="photo-info"><span>Architecture</span><h2>Modern Form</h2></div>
+      </article>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="close" id="close" aria-label="Close image">×</button>
+    <button class="previous" id="previous" aria-label="Previous image">‹</button>
+    <img id="lightbox-image" src="" alt="">
+    <button class="next" id="next" aria-label="Next image">›</button>
+    <p id="lightbox-caption"></p>
+  </div>
+  <footer>Built with HTML · CSS · JavaScript <span>© 2026 FRAME</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
