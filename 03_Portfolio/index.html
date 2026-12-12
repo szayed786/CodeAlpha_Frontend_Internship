@@ -1,107 +1,145 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Zayed's Portfolio</title>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-</head>
-<body>
- <header>
-  <nav class="navbar">
-    <div class="logo">Syed Zayed Portfolio</div>
-     <div class="menu-btn">
-    <i class="fa-solid fa-bars menu-btn "
-     id="menu-btn"></i>
-     </div>
-  <ul class="nav-links" id="nav-links">
-    <li> <a href="#home">Home</a></li>
-    <li> <a href="#about">About Me</a></li>
-    <li> <a href="#skills">Skills</a></li>
-    <li> <a href="#projects">Projects</a></li>
-    <li> <a href="#education">Education</a></li>
-    <li> <a href="#contact">Contact Me</a></li>
-  </ul>
-  </nav>
- 
-  </div>
- </header>
- <section id="home" class="home">
-  <div class="home-content">
-    <h3>My Name is</h3>
-    <h1>Syed Zayed Uddin</h1>
-    <h2>Python Developer | Web Developer</h2>
-    <p>Passionate About Python , Artificial Intelligence,
-      Machine Learning and Full Stack Web Development.
-      I love Building Modern and responsive Websites.
-    </p>
-    <div class="buttons">
-      <a href="Syed Zayed Uddin CV.pdf" class="btn">Download Resume</a>
-    </div>
-    <div class="home-image">
-      <img src="bg.png" alt="">
-    </div>
-  </div>
- </section>
- <section id="about">
- <h2 class="title">About Me</h2>
- <h3>Who Am I ?</h3>
-  <p>
-    I am Syed Zayed, a BCA student Passionate
-    about,python,AI & ML and web Development.
-    I enjoy solving problems and creating beautiful Websites.
-  </p>
- </section>
- <section id="skills">
-  <h2 class="skills">Skills</h2>
-  <div class="skill-box">
-    <div class="skill">HTML</div>
-    <div class="skill">CSS</div>
-    <div class="skill">JAVASCRIPT</div>
-    <div class="skill">PYTHON</div>
-    <div class="skill">MYSQL</div>
-    <div class="skill">GITHUB</div>
-  </div>
- </section>
-  <section id="projects">
-  <h2 class="title">My Projects</h2>
-  <div class="card">
-    <h2>Restaurant Website</h2>
-    <p>Created a Restaurant responsive Website using HTML & CSS</p>
-  </div>
-  <div class="card">
-    <h2>Hotel Booking Website</h2>
-    <p>Responsive Hotel Booking Website</p>
-  </div>
-  <div class="card">
-    <h2>Personal Portfolio Website</h2>
-    <p>Modern Personal Portfolio Website</p>
-  </div>
-  <div class="card">
-    <h2>GYM Website</h2>
-    <p>Responsive Gym Website</p>
-  </div>
- </section>
- <section id="education">
-  <h2 class="title">
-    Education
-  </h2>
-  <div class="edu-card">
-    <h3>Bachelor of Computer Applications (BCA)</h3>
-    <p>Bengal College Of Engineering and Technology</p>
-  </div>
- </section>
- <section id="contact">
-  <h2 class="title">Contact Me</h2>
-<form> <input type="text" placeholder="Your Name">
-<form> <input type="email" placeholder="Your Email">
-  <textarea name="" id=""></textarea>
-  <button type="submit">Submit Now</button>
-</form>
- </section>
- <footer>
-  &copy;2026 Zayed |All Rights Reserved.
- </footer>
- <script src="script.js"></script>
- </body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal portfolio of a front-end developer."
+    />
+    <title>Zayed — Front-End Developer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="nav">
+      <a class="wordmark" href="#home">Zayed Portfolio<span></span></a>
+      <div class="navlinks">
+        <a href="#about">About</a><a href="#skills">Skills</a
+        ><a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </div>
+      <a class="nav-cta" href="#contact">Let's talk ↗</a>
+    </nav>
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> AVAILABLE TO LEARN & COLLABORATE</p>
+          <h1>Building digital<br /><em>experiences.</em></h1>
+          <p class="lead">
+            Hi, I'm <strong>Syed Zayed</strong> — an aspiring front-end
+            developer who enjoys turning ideas into clean, responsive web
+            experiences.
+          </p>
+          <div class="actions">
+            <a class="primary" href="#projects">Explore my work ↗</a
+            ><a class="secondary" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="orb"></div>
+          <div class="code-card">
+            <div class="dots">
+              <i></i><i></i><i></i><span>developer.js</span>
+            </div>
+            <pre><b>const</b> developer = {
+  name: <i>"Syed Zayed"</i>,
+  role: <i>"Front-End Developer"</i>,
+  skills: [<i>"HTML"</i>, <i>"CSS"</i>,
+           <i>"JavaScript"</i>],
+  mindset: <i>"Always learning"</i>
+};</pre>
+            <div class="card-bottom">
+              <span>●</span> Building something meaningful
+            </div>
+          </div>
+        </div>
+        <a class="scroll" href="#about">SCROLL TO DISCOVER ↓</a>
+      </section>
+      <section class="section about" id="about">
+        <p class="eyebrow">01 / ABOUT ME</p>
+        <div>
+          <h2>Curious mind.<br /><em>Creative builder.</em></h2>
+          <p>
+            I'm learning and growing in web development, with a focus on
+            creating websites that are simple to use, visually engaging, and
+            work smoothly across devices. I enjoy experimenting with layouts,
+            improving my code, and learning by building projects.
+          </p>
+        </div>
+      </section>
+      <section class="section" id="skills">
+        <p class="eyebrow">02 / MY TOOLKIT</p>
+        <h2>Skills & <em>technologies.</em></h2>
+        <div class="skills">
+          <div>
+            <b>01</b>
+            <h3>HTML5</h3>
+            <p>Semantic page structure</p>
+          </div>
+          <div>
+            <b>02</b>
+            <h3>CSS3</h3>
+            <p>Responsive layouts & styling</p>
+          </div>
+          <div>
+            <b>03</b>
+            <h3>JavaScript</h3>
+            <p>Interactive web experiences</p>
+          </div>
+          <div>
+            <b>04</b>
+            <h3>Git & GitHub</h3>
+            <p>Version control fundamentals</p>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="projects">
+        <p class="eyebrow">03 / SELECTED WORK</p>
+        <h2>Things I've <em>built.</em></h2>
+        <div class="project-grid">
+          <article class="project">
+            <div class="project-visual gallery-visual">▦</div>
+            <p>01 — HTML / CSS / JS</p>
+            <h3>Image Gallery</h3>
+            <span
+              >Responsive gallery with category filters and lightbox
+              navigation.</span
+            >
+          </article>
+          <article class="project">
+            <div class="project-visual calc-visual">＋</div>
+            <p>02 — HTML / CSS / JS</p>
+            <h3>Smart Calculator</h3>
+            <span
+              >A clean calculator with arithmetic operations and keyboard
+              support.</span
+            >
+          </article>
+          <article class="project">
+            <div class="project-visual portfolio-visual">&lt;/&gt;</div>
+            <p>03 — HTML / CSS / JS</p>
+            <h3>Personal Portfolio</h3>
+            <span
+              >A responsive space to introduce myself and showcase my
+              work.</span
+            >
+          </article>
+        </div>
+      </section>
+      <section class="contact" id="contact">
+        <p class="eyebrow">04 / CONTACT</p>
+        <h2>Have an idea?<br /><em>Let's connect.</em></h2>
+        <p>I'm open to learning opportunities, feedback, and collaboration.</p>
+      <a class="primary"
+   href="https://mail.google.com/mail/?view=cm&fs=1&to=syedzayed877@gmail.com"
+   target="_blank">
+   Email Me
+</a>
+      </section>
+    </main>
+    <footer>
+      <span>© 2026 Syed Zayed</span><span>Designed with curiosity & code.</span
+      ><a href="#home">Back to top ↑</a>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
